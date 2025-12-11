@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1438102F2EEB83F30012AD38 /* DynamicNotchKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1438102E2EEB83F30012AD38 /* DynamicNotchKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		1438100D2EEB829E0012AD38 /* Kairos.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Kairos.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1438102F2EEB83F30012AD38 /* DynamicNotchKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = Kairos;
 			packageProductDependencies = (
+				1438102E2EEB83F30012AD38 /* DynamicNotchKit */,
 			);
 			productName = Kairos;
 			productReference = 1438100D2EEB829E0012AD38 /* Kairos.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = 143810042EEB829E0012AD38;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1438102D2EEB83F30012AD38 /* XCRemoteSwiftPackageReference "DynamicNotchKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 1438100E2EEB829E0012AD38 /* Products */;
 			projectDirPath = "";
@@ -315,6 +324,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1438102D2EEB83F30012AD38 /* XCRemoteSwiftPackageReference "DynamicNotchKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/MrKai77/DynamicNotchKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1438102E2EEB83F30012AD38 /* DynamicNotchKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1438102D2EEB83F30012AD38 /* XCRemoteSwiftPackageReference "DynamicNotchKit" */;
+			productName = DynamicNotchKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 143810052EEB829E0012AD38 /* Project object */;
 }
